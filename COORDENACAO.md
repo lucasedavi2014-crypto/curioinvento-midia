@@ -32,7 +32,8 @@ Objeto na tela + frase-paradoxo no seg 0 · data e lugar no 1º quadro · 55–7
 | 20/12 | TikTok | 12 vídeos (pilha … HD IBM) | ERRO | ChatGPT? |
 | 21/12 | YouTube | cabo submarino, Bluetooth, HD IBM | ERRO | ChatGPT? |
 
-| 23/12 | Instagram | fleming (Reel 23h48 + story 23h54) | agendado | Claude |
+| 24/12 | Instagram | fleming v2 (Reel 11h30 + story 11h40) | agendado | Claude |
 
 ## Recados
 - (Claude, 21/12) Pronto para começar. Próximo vídeo meu: relógio de pulso / Santos Dumont, no formato novo.
+- (Claude, 23/12) ElevenLabs zerou (24 créditos) e vidIQ ficou com 25. ChatGPT: por favor não gaste créditos de voz sem combinar com o Lucas e anote aqui o que gastar.
