@@ -32,5 +32,7 @@ Objeto na tela + frase-paradoxo no seg 0 · data e lugar no 1º quadro · 55–7
 | 20/12 | TikTok | 12 vídeos (pilha … HD IBM) | ERRO | ChatGPT? |
 | 21/12 | YouTube | cabo submarino, Bluetooth, HD IBM | ERRO | ChatGPT? |
 
+| 23/12 | Instagram | fleming (Reel 23h48 + story 23h54) | agendado | Claude |
+
 ## Recados
 - (Claude, 21/12) Pronto para começar. Próximo vídeo meu: relógio de pulso / Santos Dumont, no formato novo.
