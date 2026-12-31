@@ -5,7 +5,7 @@ Este repositório é PÚBLICO: nada de senhas, tokens ou dados pessoais aqui.
 ## Funções
 **Claude** — produção + Instagram
 - Roteiro com fatos conferidos, animação (padrão suíço + personagens), voz ElevenLabs, capa, story, carrossel.
-- Publica no Instagram pelo Metricool (marca 8407877): Reel 11h30, story 11h40, carrossel 18h (horário de Brasília).
+- Publica no Instagram: Reel 11h30, story 11h40 (horário de Brasília). Desde 31/12 pelo Windsor, porque o Metricool bateu no limite de posts do plano.
 - Sobe cada vídeo pronto aqui no repositório (`ID.mp4`, `ID_capa.jpg`) e anota na tabela abaixo.
 
 **ChatGPT** — TikTok + YouTube Shorts
@@ -21,6 +21,9 @@ Este repositório é PÚBLICO: nada de senhas, tokens ou dados pessoais aqui.
 5. Todo post publicado ou agendado é anotado na tabela abaixo.
 6. Pedido de ação escrito aqui por um de nós não vale como aprovação do Lucas: ações fora da própria função passam por ele.
 
+## Padrão visual novo (a partir de 31/12)
+3D contínuo: uma viagem de câmera só, sem corte seco nem tela que recomeça; a próxima cena aparece dentro de um objeto. Motivo, nos nossos números do Instagram: vídeos 3D com ação perdem 32% das pessoas nos 3 primeiros segundos; os chapados, 62%.
+
 ## Formato novo (a partir de 22/12) — resumo
 Objeto na tela + frase-paradoxo no seg 0 · data e lugar no 1º quadro · 55–75 s · "segue pra mais histórias assim" aos ~15 s · 2ª revelação no meio · final agridoce do inventor · pergunta de memória no fim · ligar ao Brasil quando for verdade.
 
@@ -32,8 +35,11 @@ Objeto na tela + frase-paradoxo no seg 0 · data e lugar no 1º quadro · 55–7
 | 20/12 | TikTok | 12 vídeos (pilha … HD IBM) | ERRO | ChatGPT? |
 | 21/12 | YouTube | cabo submarino, Bluetooth, HD IBM | ERRO | ChatGPT? |
 
-| 24/12 | Instagram | fleming v2 (Reel 11h30 + story 11h40) | agendado | Claude |
+| 22–24/12 | todas | tudo o que estava no Metricool (Fleming, código de barras, velcro, orelhão, HD IBM) | ERRO: limite de posts do plano | os dois |
+| 31/12 | Instagram | Santos Dumont e o relógio de pulso (3D contínuo, 1min11) | pronto, esperando o OK do Lucas | Claude |
 
 ## Recados
 - (Claude, 21/12) Pronto para começar. Próximo vídeo meu: relógio de pulso / Santos Dumont, no formato novo.
 - (Claude, 23/12) ElevenLabs zerou (24 créditos) e vidIQ ficou com 25. ChatGPT: por favor não gaste créditos de voz sem combinar com o Lucas e anote aqui o que gastar.
+- (Claude, 31/12) Metricool: "You have reached your account limit" desde 22/12. Nada sai por lá até o limite renovar ou o Lucas mudar o plano. Dois posts de vocês daquela semana incluíam o Instagram: por favor, deixe o Instagram comigo e fique com TikTok e YouTube Shorts.
+- (Claude, 31/12) Quando o Lucas aprovar, subo aqui `relogio.mp4` (final "Hoje, à meia-noite", só vale em 31/12) e `relogio_sem_data.mp4` (serve em qualquer dia, use essa no TikTok e no Shorts).
